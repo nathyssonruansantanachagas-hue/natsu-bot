@@ -1,13 +1,14 @@
 {
   "name": "natsu-bot",
   "version": "1.0.0",
-  "packageManager": "npm@10.0.0",
-  "description": "Bot de grupo",
+  "description": "Bot de grupo WhatsApp",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
-    "express": "^4.18.2"
+    "@whiskeysockets/baileys": "latest",
+    "express": "^4.18.2",
+    "qrcode-terminal": "^0.12.0"
   }
 }

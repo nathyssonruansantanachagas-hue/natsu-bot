@@ -1,6 +1,7 @@
-
+{
   "name": "natsu-bot",
   "version": "1.0.0",
+  "packageManager": "npm@10.0.0",
   "description": "Bot de grupo",
   "main": "index.js",
   "scripts": {
